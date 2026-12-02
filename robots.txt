@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://iptvparatvbox.site/sitemap.xml

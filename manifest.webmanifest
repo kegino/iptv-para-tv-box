@@ -1,0 +1,18 @@
+{
+  "name": "TVBoxIPTV — IPTV para TV Box: qualquer TV vira uma central de streaming",
+  "short_name": "TVBoxIPTV",
+  "description": "IPTV para TV Box com instalação simples: instale o app na sua TV Box Android, configure em minutos e assista a 35.000+ canais, filmes, séries e futebol em 4K. Teste grátis 5 horas.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#2e1065",
+  "theme_color": "#2e1065",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
