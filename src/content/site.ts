@@ -21,7 +21,7 @@ export const SITE: SiteConfig = {
   "heroLead": "Transforme qualquer TV com entrada HDMI em uma central completa de canais, filmes, séries e futebol. Lista otimizada para TV Box Android com XCIPTV, Smarters, TiviMate e suporte no cabo ou Wi-Fi.",
   "heroPrimaryCta": "Testar na TV Box Grátis",
   "heroSecondaryCta": "Assinar para TV Box",
-  "heroAlt": "Smart TV e Android TV Box conectados reproduzindo 4K — TV Box IPTV",
+  "heroAlt": "Smart TV e Android TV Box conectados reproduzindo 4K, TV Box IPTV",
   "heroSpecs": [
     {
       "label": "Aparelhos",
@@ -109,7 +109,7 @@ export const SITE: SiteConfig = {
   ],
   "plansEyebrow": "Planos para TV Box",
   "plansTitle": "Planos completos para sua TV Box",
-  "plansDescription": "Teste por 5 horas na sua TV Box antes de contratar — planos a partir de R$35 com 2 telas.",
+  "plansDescription": "Teste por 5 horas na sua TV Box antes de contratar, planos a partir de R$35 com 2 telas.",
   "planFeatures": [
     "35.000+ Canais ao vivo",
     "Filmes e Séries atualizados",
