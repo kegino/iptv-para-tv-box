@@ -8,7 +8,7 @@ export const SITE: SiteConfig = {
   "shortName": "TVBoxIPTV",
   "tagline": "IPTV para TV Box Android, Mi Box, Fire Stick e receptores em 4K",
   "homeTitle": "IPTV para TV Box: Transforme Qualquer TV em Smart TV 4K",
-  "homeDescription": "Instale IPTV na sua TV Box Android (MXQ, TX9, Mi Box, Fire TV Stick) em minutos. Lista leve em H265 com 35.000+ canais, filmes, séries e futebol sem travar. Teste grátis.",
+  "homeDescription": "IPTV para TV Box Android (MXQ, Mi Box, Fire TV Stick) em minutos. Lista leve em H265 com 35.000+ canais, filmes, séries e esportes. Teste grátis 5h.",
   "themeColor": "#140c08",
   "layoutVariant": "split",
   "whatsappPhone": "5562982658713",
