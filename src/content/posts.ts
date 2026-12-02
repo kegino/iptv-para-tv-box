@@ -1,19 +1,18 @@
-import imgSemTravar from "@/assets/blog/iptv-sem-travar.webp";
-import imgComoEscolher from "@/assets/blog/como-escolher.webp";
-import imgSmartTv from "@/assets/blog/smart-tv.webp";
-import imgFutebol from "@/assets/blog/futebol.webp";
-import imgGuiaIptv from "@/assets/blog/guia-iptv.webp";
-import imgAppsIptv from "@/assets/blog/apps-iptv.webp";
-import imgIptv4k from "@/assets/blog/iptv-4k.webp";
-import imgIptvAndroid from "@/assets/blog/iptv-android.webp";
-import imgIptvLegal from "@/assets/blog/iptv-legal.webp";
-import imgIptvVsStreaming from "@/assets/blog/iptv-vs-streaming.webp";
-import imgPagamentoSeguro from "@/assets/blog/pagamento-seguro.webp";
+import imgPost0 from "@/assets/blog/como-instalar-iptv-na-tv-box.webp";
+import imgPost1 from "@/assets/blog/configurar-tv-box-para-iptv.webp";
+import imgPost2 from "@/assets/blog/iptv-na-tv-box-travando.webp";
+import imgPost3 from "@/assets/blog/qual-tv-box-comprar-para-iptv.webp";
+import imgPost4 from "@/assets/blog/smarters-ou-xciptv-na-tv-box.webp";
+import imgPost5 from "@/assets/blog/tv-box-4k-para-iptv.webp";
+import imgPost6 from "@/assets/blog/tv-box-android-vs-tv-box-generica.webp";
+import imgPost7 from "@/assets/blog/tv-box-homologada-anatel-iptv.webp";
+import imgPost8 from "@/assets/blog/tv-box-iptv-wifi-ou-cabo.webp";
+import imgPost9 from "@/assets/blog/tv-box-vs-fire-stick-iptv.webp";
 import type { BlogPost } from "./types";
 
 export const POSTS: BlogPost[] = [
 {
-  "image": imgSmartTv,
+  "image": imgPost0,
   "slug": "como-instalar-iptv-na-tv-box",
   "title": "Como instalar IPTV na TV Box: guia passo a passo",
   "seoTitle": "Como instalar IPTV na TV Box: guia passo a passo | Blog TV Box IPTV",
@@ -88,7 +87,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgSmartTv,
+  "image": imgPost1,
   "slug": "configurar-tv-box-para-iptv",
   "title": "Como configurar a TV Box para IPTV",
   "seoTitle": "Como configurar a TV Box para IPTV | Blog TV Box IPTV",
@@ -172,7 +171,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgSmartTv,
+  "image": imgPost2,
   "slug": "iptv-na-tv-box-travando",
   "title": "IPTV na TV Box travando: causas e soluções",
   "seoTitle": "IPTV na TV Box travando: causas e soluções | Blog TV Box IPTV",
@@ -256,7 +255,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgPagamentoSeguro,
+  "image": imgPost3,
   "slug": "qual-tv-box-comprar-para-iptv",
   "title": "Qual TV Box comprar para IPTV?",
   "seoTitle": "Qual TV Box comprar para IPTV? | Blog TV Box IPTV",
@@ -325,7 +324,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgSmartTv,
+  "image": imgPost4,
   "slug": "smarters-ou-xciptv-na-tv-box",
   "title": "Smarters ou XCIPTV na TV Box: qual app escolher?",
   "seoTitle": "Smarters ou XCIPTV na TV Box: qual app escolher? | Blog TV Box IPTV",
@@ -413,7 +412,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgSmartTv,
+  "image": imgPost5,
   "slug": "tv-box-4k-para-iptv",
   "title": "TV Box 4K para IPTV: vale a pena?",
   "seoTitle": "TV Box 4K para IPTV: vale a pena? | Blog TV Box IPTV",
@@ -501,7 +500,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgSmartTv,
+  "image": imgPost6,
   "slug": "tv-box-android-vs-tv-box-generica",
   "title": "TV Box Android ou genérica: qual vale para IPTV?",
   "seoTitle": "TV Box Android ou genérica: qual vale para IPTV? | Blog TV Box IPTV",
@@ -588,7 +587,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgSmartTv,
+  "image": imgPost7,
   "slug": "tv-box-homologada-anatel-iptv",
   "title": "TV Box homologada Anatel: por que importa",
   "seoTitle": "TV Box homologada Anatel: por que importa | Blog TV Box IPTV",
@@ -681,7 +680,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgSmartTv,
+  "image": imgPost8,
   "slug": "tv-box-iptv-wifi-ou-cabo",
   "title": "TV Box com IPTV: Wi-Fi ou cabo de rede?",
   "seoTitle": "TV Box com IPTV: Wi-Fi ou cabo de rede? | Blog TV Box IPTV",
@@ -769,7 +768,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgSmartTv,
+  "image": imgPost9,
   "slug": "tv-box-vs-fire-stick-iptv",
   "title": "TV Box ou Fire Stick para IPTV: qual é melhor?",
   "seoTitle": "TV Box ou Fire Stick para IPTV: qual é melhor? | Blog TV Box IPTV",
