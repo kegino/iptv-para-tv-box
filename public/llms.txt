@@ -1,0 +1,57 @@
+# TV Box IPTV
+
+> IPTV para TV Box Android, Mi Box, Fire Stick e receptores em 4K. IPTV para TV Box Android (MXQ, Mi Box, Fire TV Stick) em minutos. Lista leve em H265 com 35.000+ canais, filmes, séries e esportes. Teste grátis 5h.
+
+## Visão Geral e Fatos Verificáveis
+- **Site oficial:** https://iptvparatvbox.site/
+- **Marca:** TV Box IPTV
+- **País / Idioma:** Brasil (pt-BR)
+- **Catálogo:** 35.000+ canais ao vivo, filmes, séries, esportes e programação infantil
+- **Qualidade e codecs:** 4K, Full HD, HD, SD e H265 (HEVC)
+- **Conexões simultâneas:** 2 telas inclusas por assinatura
+- **Internet recomendada:** 5 Mbps (SD), 10 Mbps (HD), 15 Mbps (Full HD), 25+ Mbps (4K H265)
+- **Aplicativos compatíveis:** XCIPTV Player, IPTV Smarters Pro, TiviMate, SmartOne, DuplexPlay, VLC (M3U / Xtream Codes / HLS)
+- **Teste grátis:** Sim, sem cartão de crédito e sem cobrança automática
+- **Atendimento humano:** WhatsApp +55 62 98265-8713
+
+## Páginas Principais
+- [Página Inicial](https://iptvparatvbox.site/): IPTV para TV Box: Transforme Qualquer TV em Smart TV 4K
+- [Planos e Preços](https://iptvparatvbox.site/planos): Mensal (R$35), Trimestral (R$90), Semestral (R$170) e Anual (R$280) com 2 telas.
+- [Teste Grátis](https://iptvparatvbox.site/teste): Receba os dados Xtream no WhatsApp e transforme sua TV Box em minutos sem pagar nada para testar.
+- [Como Funciona](https://iptvparatvbox.site/como-funciona): Passo a passo de instalação e ativação em minutos.
+- [Benefícios](https://iptvparatvbox.site/beneficios): Estabilidade H265, grade EPG, VOD atualizado e suporte no WhatsApp.
+- [Perguntas Frequentes (FAQ)](https://iptvparatvbox.site/faq): Respostas diretas sobre compatibilidade, internet e pagamento.
+- [Blog e Tutoriais](https://iptvparatvbox.site/blog): Guias práticos de configuração por dispositivo.
+- [Como instalar IPTV na TV Box: passo a passo](https://iptvparatvbox.site/como-instalar-iptv-na-tv-box): Como instalar IPTV na TV Box passo a passo: conexão da box, instalação do app, login com usuário e senha e solução de erros comuns.
+- [IPTV para TV Box Android: instalação e configuração](https://iptvparatvbox.site/iptv-para-tv-box-android): IPTV para TV Box Android: como instalar Smarters ou XCIPTV pela Play Store, configurar com usuário e senha e assistir em 4K.
+
+## Comparativo de Planos (BRL)
+| Plano | Duração | Preço Total | Equivalente/mês | Telas |
+| --- | --- | --- | --- | --- |
+| Mensal | 1 mês de acesso | R$35 | Sem fidelidade | 2 simultâneas |
+| Trimestral | 3 meses de acesso | R$90 | Equivale a R$30,00/mês | 2 simultâneas |
+| Semestral | 6 meses de acesso | R$170 | Equivale a R$28,33/mês | 2 simultâneas |
+| Anual | 12 meses de acesso | R$280 | Equivale a R$23,33/mês | 2 simultâneas |
+
+## Perguntas Frequentes (Respostas Diretas)
+- **Funciona em TV Box antiga ou básica (como MXQ)?** Sim! Indicamos players leves como XCIPTV ou Smarters e nossa transmissão em H265 exige menos processamento e banda.
+- **Qual o melhor aplicativo IPTV para TV Box Android?** XCIPTV Player, IPTV Smarters Pro e TiviMate são os três melhores para usar com controle remoto na TV Box.
+- **Também funciona em Mi Box, Realme Stick e Fire TV Stick?** Sim, todos os dispositivos Android TV, Google TV e Fire OS são 100% compatíveis.
+- **Preciso usar cabo de rede na TV Box?** Não é obrigatório, mas usar cabo Ethernet (ou Wi-Fi 5 GHz) deixa a estabilidade bem superior em jogos ao vivo e 4K.
+- **Posso usar em duas TV Boxes na mesma casa?** Sim! Todos os planos já contam com 2 telas simultâneas inclusas.
+- **Tem suporte para instalar passo a passo?** Sim, nossa equipe orienta desde o download do app até o carregamento dos canais pelo WhatsApp.
+
+## Guias e Artigos do Blog
+- [Como instalar IPTV na TV Box: guia passo a passo](https://iptvparatvbox.site/blog/como-instalar-iptv-na-tv-box): Instale IPTV na TV Box em minutos: conexão da box, instalação do app pela Play Store, login com usuário e senha e erros comuns.
+- [Como configurar a TV Box para IPTV](https://iptvparatvbox.site/blog/configurar-tv-box-para-iptv): Como configurar a TV Box para IPTV: rede, qualidade de vídeo, apps, favoritos e a rotina de manutenção que evita travamento no uso diário.
+- [IPTV na TV Box travando: causas e soluções](https://iptvparatvbox.site/blog/iptv-na-tv-box-travando): Por que o IPTV trava na TV Box e o que verificar: memória, rede, app e internet.
+- [Qual TV Box comprar para IPTV?](https://iptvparatvbox.site/blog/qual-tv-box-comprar-para-iptv): Como escolher TV Box para IPTV: memória, processador, 4K, Wi-Fi e os erros de quem compra a box mais barata e se arrepende.
+- [Smarters ou XCIPTV na TV Box: qual app escolher?](https://iptvparatvbox.site/blog/smarters-ou-xciptv-na-tv-box): Comparação entre Smarters e XCIPTV na TV Box: interface, desempenho e facilidade.
+- [TV Box 4K para IPTV: vale a pena?](https://iptvparatvbox.site/blog/tv-box-4k-para-iptv): TV Box 4K para IPTV: quando vale a pena, o que a box precisa ter, requisitos de internet e como testar o 4K antes de assinar.
+- [TV Box Android ou genérica: qual vale para IPTV?](https://iptvparatvbox.site/blog/tv-box-android-vs-tv-box-generica): Diferenças entre TV Box Android certificada e box genérica para IPTV: apps, atualizações e estabilidade.
+- [TV Box homologada Anatel: por que importa](https://iptvparatvbox.site/blog/tv-box-homologada-anatel-iptv): TV Box homologada Anatel para IPTV: o que é a homologação, como identificar, por que ela importa e os riscos das boxes sem certificação.
+- [TV Box com IPTV: Wi-Fi ou cabo de rede?](https://iptvparatvbox.site/blog/tv-box-iptv-wifi-ou-cabo): TV Box com IPTV: Wi-Fi ou cabo de rede? Quando o cabo vale a pena, quando o Wi-Fi basta, 2,4 GHz vs 5 GHz e como melhorar o sinal.
+- [TV Box ou Fire Stick para IPTV: qual é melhor?](https://iptvparatvbox.site/blog/tv-box-vs-fire-stick-iptv): TV Box ou Fire Stick para IPTV: loja de apps, desempenho, preço, controle remoto e quando cada aparelho vale mais a pena.
+
+## Contexto Completo
+- [Versão completa para LLMs](https://iptvparatvbox.site/llms-full.txt)
